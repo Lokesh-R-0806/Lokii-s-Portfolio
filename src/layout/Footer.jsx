@@ -1,10 +1,13 @@
-import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { Github, Twitter, Heart, Instagram, MessageCircle } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Github, href: "https://github.com/Lokesh-R-0806", label: "GitHub" },
+  { icon: Instagram, href: "#",label:"Instagram" },
+  { icon: MessageCircle, href: "#", label: "Whatsapp" },
   { icon: Twitter, href: "#", label: "Twitter" },
 ];
+
+
 
 const footerLinks = [
   { href: "#about", label: "About" },
@@ -23,10 +26,10 @@ export const Footer = () => {
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
             <a href="#" className="text-xl font-bold tracking-tight">
-              PM<span className="text-primary">.</span>
+              Lokesh Ramasamy<span className="text-primary">.</span>
             </a>
             <p className="text-sm text-muted-foreground mt-2">
-              © {currentYear} Pedro Machado. All rights reserved.
+              © {currentYear} Lokesh Ramasamy. All rights reserved.
             </p>
           </div>
 

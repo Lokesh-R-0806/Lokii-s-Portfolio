@@ -14,19 +14,19 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "pedro@example.com",
-    href: "mailto:pedro@example.com",
+    value: "lokeshramasamy0806@gmail.com",
+    href: "mailto:lokeshramasamy0806@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: "+91 7539916623",
+    href: "tel:+917539916623",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "San Francisco, CA",
+    value: "Chennai",
     href: "#",
   },
 ];
@@ -63,9 +63,9 @@ export const Contact = () => {
         serviceId,
         templateId,
         {
-          name: formData.name,
-          email: formData.email,
-          message: formData.message,
+          user_name: formData.name,
+          user_email: formData.email,
+          user_message: formData.message,
         },
         publicKey
       );
@@ -75,7 +75,7 @@ export const Contact = () => {
         message: "Message sent successfully! I'll get back to you soon.",
       });
       setFormData({ name: "", email: "", message: "" });
-    } catch (err) {
+    } catch (error) {
       console.error("EmailJS error:", error);
       setSubmitStatus({
         type: "error",
